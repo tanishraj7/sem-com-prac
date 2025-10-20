@@ -1,0 +1,402 @@
+[
+    {
+        "full_sentence": "I am freezing in this weather.",
+        "semantic_intent": "weather freezing"
+    },
+    {
+        "full_sentence": "I'm starving, haven't eaten all day.",
+        "semantic_intent": "eaten haven starving"
+    },
+    {
+        "full_sentence": "Let's go grab lunch.",
+        "semantic_intent": "lunch grab let"
+    },
+    {
+        "full_sentence": "I can't find my keys anywhere.",
+        "semantic_intent": "keys"
+    },
+    {
+        "full_sentence": "Are you free this weekend?",
+        "semantic_intent": "weekend free"
+    },
+    {
+        "full_sentence": "I'm so tired after work.",
+        "semantic_intent": "work tired"
+    },
+    {
+        "full_sentence": "The room is too hot.",
+        "semantic_intent": "hot room"
+    },
+    {
+        "full_sentence": "I need some water.",
+        "semantic_intent": "water need"
+    },
+    {
+        "full_sentence": "I'm feeling really down today.",
+        "semantic_intent": "really today feeling"
+    },
+    {
+        "full_sentence": "Can we meet tomorrow?",
+        "semantic_intent": "meet tomorrow"
+    },
+    {
+        "full_sentence": "I'm sweating like crazy.",
+        "semantic_intent": "sweating crazy like"
+    },
+    {
+        "full_sentence": "My phone battery is dead.",
+        "semantic_intent": "dead battery phone"
+    },
+    {
+        "full_sentence": "I forgot my umbrella.",
+        "semantic_intent": "umbrella forgot"
+    },
+    {
+        "full_sentence": "Let's hang out soon.",
+        "semantic_intent": "soon hang let"
+    },
+    {
+        "full_sentence": "It's raining heavily outside.",
+        "semantic_intent": "raining heavily outside"
+    },
+    {
+        "full_sentence": "I'm stuck on this problem.",
+        "semantic_intent": "stuck problem"
+    },
+    {
+        "full_sentence": "That was a great movie.",
+        "semantic_intent": "movie great"
+    },
+    {
+        "full_sentence": "Sorry for being late.",
+        "semantic_intent": "sorry late"
+    },
+    {
+        "full_sentence": "I can't concentrate right now.",
+        "semantic_intent": "concentrate right"
+    },
+    {
+        "full_sentence": "I'm really excited for the trip!",
+        "semantic_intent": "trip excited really"
+    },
+    {
+        "full_sentence": "Please turn off the lights.",
+        "semantic_intent": "turn lights"
+    },
+    {
+        "full_sentence": "I'm not feeling well today.",
+        "semantic_intent": "today feeling"
+    },
+    {
+        "full_sentence": "I just want to sleep.",
+        "semantic_intent": "just sleep want"
+    },
+    {
+        "full_sentence": "That song made me cry.",
+        "semantic_intent": "song"
+    },
+    {
+        "full_sentence": "It's too noisy here.",
+        "semantic_intent": "noisy"
+    },
+    {
+        "full_sentence": "I'm feeling a bit sick.",
+        "semantic_intent": "sick bit feeling"
+    },
+    {
+        "full_sentence": "Can you help me, please?",
+        "semantic_intent": "help"
+    },
+    {
+        "full_sentence": "I need a break.",
+        "semantic_intent": "break need"
+    },
+    {
+        "full_sentence": "My head hurts a lot.",
+        "semantic_intent": "lot head hurts"
+    },
+    {
+        "full_sentence": "I'm feeling lonely.",
+        "semantic_intent": "lonely feeling"
+    },
+    {
+        "full_sentence": "Let's go shopping today.",
+        "semantic_intent": "shopping today let"
+    },
+    {
+        "full_sentence": "I'm freezing without my jacket.",
+        "semantic_intent": "jacket freezing"
+    },
+    {
+        "full_sentence": "My internet is not working.",
+        "semantic_intent": "working internet"
+    },
+    {
+        "full_sentence": "I had a great time yesterday.",
+        "semantic_intent": "yesterday time great"
+    },
+    {
+        "full_sentence": "I lost my wallet.",
+        "semantic_intent": "wallet lost"
+    },
+    {
+        "full_sentence": "Let's watch a movie tonight.",
+        "semantic_intent": "watch tonight movie"
+    },
+    {
+        "full_sentence": "I forgot to bring my ID.",
+        "semantic_intent": "id bring forgot"
+    },
+    {
+        "full_sentence": "I need to charge my phone.",
+        "semantic_intent": "charge phone need"
+    },
+    {
+        "full_sentence": "This chair is uncomfortable.",
+        "semantic_intent": "uncomfortable chair"
+    },
+    {
+        "full_sentence": "Let's order some pizza.",
+        "semantic_intent": "pizza order let"
+    },
+    {
+        "full_sentence": "I miss my family.",
+        "semantic_intent": "family miss"
+    },
+    {
+        "full_sentence": "The AC is too cold.",
+        "semantic_intent": "ac cold"
+    },
+    {
+        "full_sentence": "I feel dizzy.",
+        "semantic_intent": "dizzy feel"
+    },
+    {
+        "full_sentence": "I'm getting bored.",
+        "semantic_intent": "bored getting"
+    },
+    {
+        "full_sentence": "This room is messy.",
+        "semantic_intent": "messy room"
+    },
+    {
+        "full_sentence": "That joke was hilarious.",
+        "semantic_intent": "joke hilarious"
+    },
+    {
+        "full_sentence": "I'm scared of spiders.",
+        "semantic_intent": "spiders scared"
+    },
+    {
+        "full_sentence": "I want to go outside.",
+        "semantic_intent": "outside want"
+    },
+    {
+        "full_sentence": "Can you come with me?",
+        "semantic_intent": "come"
+    },
+    {
+        "full_sentence": "I'm not in the mood today.",
+        "semantic_intent": "mood today"
+    },
+    {
+        "full_sentence": "I'm having a headache.",
+        "semantic_intent": "having headache"
+    },
+    {
+        "full_sentence": "I'm really angry right now.",
+        "semantic_intent": "angry right really"
+    },
+    {
+        "full_sentence": "Can you please explain this?",
+        "semantic_intent": "explain"
+    },
+    {
+        "full_sentence": "The food was delicious!",
+        "semantic_intent": "delicious food"
+    },
+    {
+        "full_sentence": "I don't feel like talking.",
+        "semantic_intent": "talking don like"
+    },
+    {
+        "full_sentence": "I'll call you later.",
+        "semantic_intent": "ll later"
+    },
+    {
+        "full_sentence": "I'm very sleepy.",
+        "semantic_intent": "sleepy"
+    },
+    {
+        "full_sentence": "It's too early for this.",
+        "semantic_intent": "early"
+    },
+    {
+        "full_sentence": "I'm so embarrassed.",
+        "semantic_intent": "embarrassed"
+    },
+    {
+        "full_sentence": "It smells really bad here.",
+        "semantic_intent": "smells bad really"
+    },
+    {
+        "full_sentence": "I want to lie down.",
+        "semantic_intent": "lie want"
+    },
+    {
+        "full_sentence": "Let's take a break.",
+        "semantic_intent": "break let"
+    },
+    {
+        "full_sentence": "My stomach hurts.",
+        "semantic_intent": "stomach hurts"
+    },
+    {
+        "full_sentence": "I had a long day.",
+        "semantic_intent": "long day"
+    },
+    {
+        "full_sentence": "I'm excited for tomorrow.",
+        "semantic_intent": "tomorrow excited"
+    },
+    {
+        "full_sentence": "It's getting dark outside.",
+        "semantic_intent": "dark getting outside"
+    },
+    {
+        "full_sentence": "I forgot my homework.",
+        "semantic_intent": "homework forgot"
+    },
+    {
+        "full_sentence": "This coffee is too strong.",
+        "semantic_intent": "strong coffee"
+    },
+    {
+        "full_sentence": "I miss the old days.",
+        "semantic_intent": "old days miss"
+    },
+    {
+        "full_sentence": "Let's go for a walk.",
+        "semantic_intent": "walk let"
+    },
+    {
+        "full_sentence": "I'm feeling nervous.",
+        "semantic_intent": "nervous feeling"
+    },
+    {
+        "full_sentence": "I'm afraid I can't do it.",
+        "semantic_intent": "afraid"
+    },
+    {
+        "full_sentence": "I'm not sure what to say.",
+        "semantic_intent": "sure say"
+    },
+    {
+        "full_sentence": "It's my birthday today!",
+        "semantic_intent": "birthday today"
+    },
+    {
+        "full_sentence": "I don't know what to wear.",
+        "semantic_intent": "wear know don"
+    },
+    {
+        "full_sentence": "I'm not hungry.",
+        "semantic_intent": "hungry"
+    },
+    {
+        "full_sentence": "I feel better now.",
+        "semantic_intent": "better feel"
+    },
+    {
+        "full_sentence": "This weather is beautiful.",
+        "semantic_intent": "weather beautiful"
+    },
+    {
+        "full_sentence": "I'm in a rush.",
+        "semantic_intent": "rush"
+    },
+    {
+        "full_sentence": "That was very rude of him.",
+        "semantic_intent": "rude"
+    },
+    {
+        "full_sentence": "I'm lost, can you help?",
+        "semantic_intent": "lost help"
+    },
+    {
+        "full_sentence": "I need to study for my exam.",
+        "semantic_intent": "study exam need"
+    },
+    {
+        "full_sentence": "I'm running late.",
+        "semantic_intent": "running late"
+    },
+    {
+        "full_sentence": "I don't understand this.",
+        "semantic_intent": "understand don"
+    },
+    {
+        "full_sentence": "Let's play a game.",
+        "semantic_intent": "play game let"
+    },
+    {
+        "full_sentence": "My room is a mess.",
+        "semantic_intent": "mess room"
+    },
+    {
+        "full_sentence": "I feel like crying.",
+        "semantic_intent": "crying like feel"
+    },
+    {
+        "full_sentence": "I'm going to sleep now.",
+        "semantic_intent": "going sleep"
+    },
+    {
+        "full_sentence": "I enjoyed our conversation.",
+        "semantic_intent": "conversation enjoyed"
+    },
+    {
+        "full_sentence": "I'm feeling hopeful.",
+        "semantic_intent": "hopeful feeling"
+    },
+    {
+        "full_sentence": "Let's not argue right now.",
+        "semantic_intent": "argue right let"
+    },
+    {
+        "full_sentence": "I'm running out of time.",
+        "semantic_intent": "time running"
+    },
+    {
+        "full_sentence": "I can't believe this happened.",
+        "semantic_intent": "believe happened"
+    },
+    {
+        "full_sentence": "I'm craving something sweet.",
+        "semantic_intent": "sweet craving"
+    },
+    {
+        "full_sentence": "This place is beautiful.",
+        "semantic_intent": "place beautiful"
+    },
+    {
+        "full_sentence": "I feel like dancing.",
+        "semantic_intent": "dancing like feel"
+    },
+    {
+        "full_sentence": "I'm worried about my exam.",
+        "semantic_intent": "worried exam"
+    },
+    {
+        "full_sentence": "I want to be alone.",
+        "semantic_intent": "want"
+    },
+    {
+        "full_sentence": "It's too cold to go out.",
+        "semantic_intent": "cold"
+    },
+    {
+        "full_sentence": "I forgot my password.",
+        "semantic_intent": "password forgot"
+    }
+]
